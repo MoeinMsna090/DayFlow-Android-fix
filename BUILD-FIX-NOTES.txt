@@ -1,0 +1,7 @@
+Build fixes applied from the GitHub Actions Kotlin compiler log:
+1. ICU4J PersianCalendar uses setTime(Date)/getTime(), not java.util.Calendar's Kotlin `time` property.
+2. PersianCalendar is constructed with an ICU ULocale.
+3. Passed the missing onResetFont callback into Page.
+4. Workflow installs platform-tools alongside Android platform/build-tools.
+
+Upload the contents of this folder to the repository root, replacing existing files.
